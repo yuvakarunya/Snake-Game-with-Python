@@ -1,10 +1,9 @@
-# Retro Snake Game 🐍
+#Snake Game 🐍
 
-A classic Snake Game built using Python and Tkinter, featuring a retro-inspired design.
-
+My first Game Ever Inspired By Nokia Using Python
 ## Preview
 
-![Snake Game Preview](https://raw.githubusercontent.com/yuvakarunya/Snake-Game-with-Python/main/Snake_Game.png)
+![Snake Game Preview](./Snake%20Game.png)
 
 ## Features
 
@@ -37,12 +36,12 @@ A classic Snake Game built using Python and Tkinter, featuring a retro-inspired 
 ## How to Run
 
 1. Make sure Python is installed.
-2. Download `Snake Game.py`.
+2. Download `Snake_Game.py`.
 3. Open a terminal in the project folder.
 4. Run:
 
 ```bash
-python "Snake Game.py"
+python Snake_Game.py
 ```
 
 ---
