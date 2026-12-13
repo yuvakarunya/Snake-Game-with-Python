@@ -1,6 +1,6 @@
-# Retro Snake Game 🐍
+# Snake Game 🐍
 
-A classic Snake Game built using Python and Tkinter, featuring a retro-inspired design.
+My first Game Inspired from the Nokia Phone Which I have 
 
 ## Preview
 
